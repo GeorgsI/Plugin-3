@@ -1,0 +1,20 @@
+{
+    "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+    "name": "plg_galleryphoto",
+    "version": "1.0.0",
+    "description": "galleryphoto",
+    "license": "GPL-2.0-or-later",
+    "assets": [
+    {
+        "name": "script",
+        "type": "script",
+        "uri": "plg_galleryphoto/js/script.js"
+    },
+    {
+        "name": "style",
+        "type": "style",
+        "uri": "plg_galleryphoto/css/style.css"
+    }
+      
+    ]
+  }
